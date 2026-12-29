@@ -23,3 +23,20 @@ body {
     text-decoration: none;
     font-size: 22px;
 }
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+.header__nav {
+    display: flex;
+    gap: 28px;
+    font-size: 14px;
+}
+
+.header__nav a {
+    color: #ffffff;
+    text-decoration: none;
+}

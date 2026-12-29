@@ -78,7 +78,7 @@ body {
 
 .hero {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 64px;
     padding: 24px 38px;
 }
@@ -88,13 +88,17 @@ body {
     display: flex;
     flex-direction: column;
     gap: 24px;
+    position: sticky;
+    top: 200px;
+    margin-top: 90px;
 }
 
 .hero__image {
     flex: 1;
     min-width: 0;
     border-radius: 8px;
-    animation: flotar 4s ease-in-out infinite;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
 }
 
 .hero__title {
@@ -109,19 +113,6 @@ body {
     gap: 12px;
 }
 
-@keyframes flotar {
-    0% {
-        transform: translateY(0);
-    }
-
-    50% {
-        transform: translateY(-12px);
-    }
-
-    100% {
-        transform: translateY(0);
-    }
-}
 .solutions {
     padding: 96px 38px;
 }

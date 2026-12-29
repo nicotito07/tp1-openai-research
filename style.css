@@ -11,9 +11,6 @@ body {
     background-color: #000000;
     color: #ffffff;
 }
-.header {
-    padding: 24px 38px;
-}
 
 .header__logo {
     display: flex;
@@ -28,6 +25,7 @@ body {
     display: flex;
     align-items: center;
     gap: 36px;
+ padding: 24px 38px;
 }
 
 .header__nav {

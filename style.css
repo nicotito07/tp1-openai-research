@@ -30,6 +30,7 @@ body {
     position: sticky;
     top: 0;
     background-color: #000000;
+    z-index: 10;
 }
 
 .header__nav {
@@ -93,6 +94,7 @@ body {
     flex: 1;
     min-width: 0;
     border-radius: 8px;
+    animation: flotar 4s ease-in-out infinite;
 }
 
 .hero__title {
@@ -105,4 +107,18 @@ body {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
+}
+
+@keyframes flotar {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
 }

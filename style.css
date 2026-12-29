@@ -122,3 +122,61 @@ body {
         transform: translateY(0);
     }
 }
+.solutions {
+    padding: 96px 38px;
+}
+
+.solutions__title {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 500;
+}
+
+.solutions__subtitle {
+    text-align: center;
+    max-width: 650px;
+    margin: 16px auto 48px;
+}
+
+.solutions__list {
+    display: flex;
+    gap: 28px;
+}
+
+.card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background-color: #1f1f1f;
+    border-radius: 8px;
+    padding: 10px 10px 24px;
+}
+
+.card__image {
+    width: 100%;
+}
+
+.card__title {
+    font-size: 24px;
+    font-weight: 500;
+    padding: 0 14px;
+}
+
+.card__subtitle {
+    font-style: italic;
+    padding: 0 14px;
+}
+
+.card__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 14px 0 34px;
+    line-height: 1.6;
+}
+
+.card .btn {
+    margin: auto 14px 0;
+    text-align: center;
+}

@@ -260,6 +260,7 @@ body {
         display: none;
     }
 }
+
 /* Pantallas muy anchas: contenido centrado */
 .header,
 .hero,
@@ -298,6 +299,7 @@ body {
 
 /* Celular */
 @media screen and (max-width: 640px) {
+
     .hero,
     .solutions,
     .footer {
@@ -335,5 +337,21 @@ body {
 
     .card {
         flex: none;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .header {
+        position: static;
+    }
+}
+
+/* Íconos del footer en una sola fila */
+@media screen and (max-width: 640px) {
+    .footer__social {
+        width: 100%;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 8px;
     }
 }

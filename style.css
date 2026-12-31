@@ -298,10 +298,9 @@ body {
     }
 }
 
-/* Tablet chica: header compacto y sin quedar fijo */
+/* Tablet chica: header compacto */
 @media screen and (max-width: 768px) {
     .header {
-        position: static;
         padding: 16px;
         gap: 16px;
     }
